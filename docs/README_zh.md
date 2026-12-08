@@ -10,4 +10,6 @@ CableVLA 是面向机器人线缆布线的多模态视觉–语言–动作框�
 - **TopoHead**：通过特权物理监督与教师–学生蒸馏学习时序线缆拓扑表征，从视觉观测中提取全局上下文。
 - **TacSense**：通过双分支触觉编码器，联合建模阵列整体的时序变化与触觉单元的局部动态，学习接触、载荷和滑移表征。
 
+使用 [MuJoCo 数据采集工作区](../CableVLA_MuJoCo_collection/docs/README_zh.md) 可生成三柱绕线示教。每条成功样本包含双视角 RGB 视频、双指触觉、腕部六维力和线缆状态。
+
 TacSense 即将在独立的 [TacSense 仓库](https://github.com/Drgon-li/TacSense)中开源。

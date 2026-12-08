@@ -10,4 +10,6 @@ CableVLA is a multimodal vision–language–action framework for robotic cable 
 - **TopoHead** learns temporal cable-topology representations through privileged physical supervision and teacher–student distillation, providing global context from visual observations.
 - **TacSense** captures whole-field temporal changes and taxel-local dynamics with a dual-branch tactile encoder, learning representations of contact, loading, and slip.
 
+Collect three-post cable-routing demonstrations with the [MuJoCo data collection workspace](CableVLA_MuJoCo_collection/README.md). Each accepted episode includes two RGB videos, tactile measurements, wrist force and torque, and cable state.
+
 TacSense will soon be open-sourced independently in the [TacSense repository](https://github.com/Drgon-li/TacSense).

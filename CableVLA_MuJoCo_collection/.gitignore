@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+outputs/
+collect/mujoco_demo_collect_v2/scenes/_ep_*.xml
+MUJOCO_LOG.TXT
